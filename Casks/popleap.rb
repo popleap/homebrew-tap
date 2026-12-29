@@ -1,6 +1,6 @@
 cask "popleap" do
-  version "1.0.3"
-  sha256 "1be6010092e184b4da45a94836af904ed674852986ad72a04e1fbbbeb1c0d029"
+  version "1.0.4"
+  sha256 "b29c5fe1fa2da9a36383c99c6ca1a240f83605b1e179a737f6fe163db2eee2b0"
 
   url "https://popleap.app/releases/PopLeap-v#{version}-macos.zip"
   name "PopLeap"
