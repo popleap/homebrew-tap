@@ -1,6 +1,6 @@
 cask "popleap" do
-  version "1.0.10"
-  sha256 "2a27774075683ab503054dec01b05f9b55c78356837dc398ca679773c0f2955a"
+  version "1.0.11"
+  sha256 "47675d5ffc69196da934fe4cc93d45b4d00ef8d652e6f79651896d8796804523"
 
   url "https://popleap.app/releases/PopLeap-v#{version}-macos.zip"
   name "PopLeap"
@@ -14,7 +14,7 @@ cask "popleap" do
     end
   end
 
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
   depends_on arch: :arm64
 
   app "PopLeap.app"
